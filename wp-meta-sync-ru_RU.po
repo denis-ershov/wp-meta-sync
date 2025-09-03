@@ -1,0 +1,495 @@
+# Russian (Russia) translation for WP Meta Sync.
+# Copyright (C) 2024 WP Meta Sync
+# This file is distributed under the same license as the WP Meta Sync plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Meta Sync 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-meta-sync\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14) ? 2 : 3);\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: wp-meta-sync\n"
+
+#. Plugin Name of the plugin
+msgid "WP Meta Sync"
+msgstr "WP Meta Sync"
+
+#. Plugin URI of the plugin
+msgid "https://github.com/your-repo/wp-meta-sync"
+msgstr "https://github.com/your-repo/wp-meta-sync"
+
+#. Description of the plugin
+msgid "High-performance synchronization of meta fields between post translations. Supports Polylang, WPML, qTranslate-X and other multilingual plugins. Optimized for large sites with 60,000+ posts and 2M+ meta records."
+msgstr "Высокопроизводительная синхронизация мета полей между переводами записей. Поддерживает Polylang, WPML, qTranslate-X и другие плагины многоязычности. Оптимизирован для больших сайтов с 60,000+ записями и 2M+ мета записями."
+
+#. Author of the plugin
+msgid "Your Name"
+msgstr "Ваше Имя"
+
+#: wp-meta-sync.php:205
+msgid "General Settings"
+msgstr "Основные настройки"
+
+#: wp-meta-sync.php:206
+msgid "Synchronization"
+msgstr "Синхронизация"
+
+#: wp-meta-sync.php:207
+msgid "Performance"
+msgstr "Производительность"
+
+#: wp-meta-sync.php:208
+msgid "Logs & Debug"
+msgstr "Логи и отладка"
+
+#: wp-meta-sync.php:219
+msgid "A multilingual plugin is required for this plugin to work. Supported plugins: Polylang, WPML, qTranslate-X, MultilingualPress."
+msgstr "Для работы этого плагина требуется плагин многоязычности. Поддерживаемые плагины: Polylang, WPML, qTranslate-X, MultilingualPress."
+
+#: wp-meta-sync.php:224
+msgid "Active multilingual plugin: %s"
+msgstr "Активный плагин многоязычности: %s"
+
+#: wp-meta-sync.php:235
+msgid "Meta Fields to Sync"
+msgstr "Мета поля для синхронизации"
+
+#: wp-meta-sync.php:238
+msgid "Enter one meta field key per line. These fields will be synchronized between post translations."
+msgstr "Введите по одному ключу мета поля на строку. Эти поля будут синхронизированы между переводами записей."
+
+#: wp-meta-sync.php:241
+msgid "Common fields:"
+msgstr "Часто используемые поля:"
+
+#: wp-meta-sync.php:248
+msgid "Post Types to Sync"
+msgstr "Типы записей для синхронизации"
+
+#: wp-meta-sync.php:258
+msgid "Select which post types should have their meta fields synchronized."
+msgstr "Выберите типы записей, мета поля которых должны синхронизироваться."
+
+#: wp-meta-sync.php:264
+msgid "Auto Sync"
+msgstr "Автоматическая синхронизация"
+
+#: wp-meta-sync.php:267
+msgid "Automatically sync meta fields when posts are saved"
+msgstr "Автоматически синхронизировать мета поля при сохранении записей"
+
+#: wp-meta-sync.php:270
+msgid "When enabled, meta fields will be synchronized automatically when you save posts."
+msgstr "Когда включено, мета поля будут синхронизироваться автоматически при сохранении записей."
+
+#: wp-meta-sync.php:278
+msgid "Manual Synchronization"
+msgstr "Ручная синхронизация"
+
+#: wp-meta-sync.php:283
+msgid "Statistics"
+msgstr "Статистика"
+
+#: wp-meta-sync.php:290
+msgid "Current Status"
+msgstr "Текущий статус"
+
+#: wp-meta-sync.php:292
+msgid "Ready"
+msgstr "Готов"
+
+#: wp-meta-sync.php:298
+msgid "Start Full Synchronization"
+msgstr "Запустить полную синхронизацию"
+
+#: wp-meta-sync.php:302
+msgid "Test Connection"
+msgstr "Проверить подключение"
+
+#: wp-meta-sync.php:318
+msgid "Batch Size"
+msgstr "Размер пакета"
+
+#: wp-meta-sync.php:323
+msgid "Number of posts to process in each batch. Larger values = faster processing, but higher server load."
+msgstr "Количество записей для обработки в каждом пакете. Большие значения = более быстрая обработка, но выше нагрузка на сервер."
+
+#: wp-meta-sync.php:325
+msgid "Recommended:"
+msgstr "Рекомендуется:"
+
+#: wp-meta-sync.php:326
+msgid "50 for shared hosting, 100+ for VPS/dedicated servers"
+msgstr "50 для shared хостинга, 100+ для VPS/выделенных серверов"
+
+#: wp-meta-sync.php:333
+msgid "Max Execution Time"
+msgstr "Максимальное время выполнения"
+
+#: wp-meta-sync.php:337
+msgid "seconds"
+msgstr "секунд"
+
+#: wp-meta-sync.php:339
+msgid "Maximum time for each sync operation. Script will automatically continue in background if needed."
+msgstr "Максимальное время для каждой операции синхронизации. Скрипт автоматически продолжится в фоне при необходимости."
+
+#: wp-meta-sync.php:345
+msgid "Background Processing"
+msgstr "Фоновая обработка"
+
+#: wp-meta-sync.php:348
+msgid "Enable background processing for large operations"
+msgstr "Включить фоновую обработку для больших операций"
+
+#: wp-meta-sync.php:351
+msgid "Uses WordPress cron to process large sync operations in the background."
+msgstr "Использует cron WordPress для обработки больших операций синхронизации в фоне."
+
+#: wp-meta-sync.php:357
+msgid "Cache Translations"
+msgstr "Кеширование переводов"
+
+#: wp-meta-sync.php:360
+msgid "Cache post translations to improve performance"
+msgstr "Кешировать переводы записей для улучшения производительности"
+
+#: wp-meta-sync.php:363
+msgid "Recommended for sites with many posts. Cache is automatically cleared every hour."
+msgstr "Рекомендуется для сайтов с большим количеством записей. Кеш автоматически очищается каждый час."
+
+#: wp-meta-sync.php:372
+msgid "Debug Mode"
+msgstr "Режим отладки"
+
+#: wp-meta-sync.php:375
+msgid "Enable debug logging"
+msgstr "Включить отладочное логирование"
+
+#: wp-meta-sync.php:378
+msgid "Log detailed information about sync operations. Logs are stored in database and cleaned up daily."
+msgstr "Логировать подробную информацию об операциях синхронизации. Логи хранятся в базе данных и очищаются ежедневно."
+
+#: wp-meta-sync.php:383
+msgid "Recent Sync Log"
+msgstr "Последние записи лога синхронизации"
+
+#: wp-meta-sync.php:390
+msgid "Clear Log"
+msgstr "Очистить лог"
+
+#: wp-meta-sync.php:394
+msgid "Refresh"
+msgstr "Обновить"
+
+#: wp-meta-sync.php:401
+msgid "Save Settings"
+msgstr "Сохранить настройки"
+
+#: wp-meta-sync.php:427
+msgid "Total Posts"
+msgstr "Всего записей"
+
+#: wp-meta-sync.php:428
+msgid "Queue Size"
+msgstr "Размер очереди"
+
+#: wp-meta-sync.php:429
+msgid "Last Full Sync"
+msgstr "Последняя полная синхронизация"
+
+#: wp-meta-sync.php:430
+msgid "Never"
+msgstr "Никогда"
+
+#: wp-meta-sync.php:444
+msgid "No log entries found."
+msgstr "Записей лога не найдено."
+
+#: wp-meta-sync.php:450
+msgid "Date"
+msgstr "Дата"
+
+#: wp-meta-sync.php:451
+msgid "Post ID"
+msgstr "ID записи"
+
+#: wp-meta-sync.php:452
+msgid "Meta Key"
+msgstr "Мета ключ"
+
+#: wp-meta-sync.php:453
+msgid "Action"
+msgstr "Действие"
+
+#: wp-meta-sync.php:454
+msgid "Status"
+msgstr "Статус"
+
+#: wp-meta-sync.php:455
+msgid "Message"
+msgstr "Сообщение"
+
+#: wp-meta-sync.php:519
+msgid "Insufficient permissions"
+msgstr "Недостаточно прав"
+
+#: wp-meta-sync.php:528
+msgid "Settings saved successfully!"
+msgstr "Настройки успешно сохранены!"
+
+#: wp-meta-sync.php:540
+msgid "Sync processor not available"
+msgstr "Обработчик синхронизации недоступен"
+
+#: wp-meta-sync.php:547
+msgid "Synchronization started successfully!"
+msgstr "Синхронизация успешно запущена!"
+
+#: wp-meta-sync.php:551
+msgid "Failed to start synchronization"
+msgstr "Не удалось запустить синхронизацию"
+
+#: wp-meta-sync.php:608
+msgid "This plugin requires a multilingual plugin to be installed and activated. Supported: Polylang, WPML, qTranslate-X, MultilingualPress."
+msgstr "Этот плагин требует установки и активации плагина многоязычности. Поддерживаются: Polylang, WPML, qTranslate-X, MultilingualPress."
+
+#: assets/js/admin.js
+msgid "Saving..."
+msgstr "Сохранение..."
+
+#: assets/js/admin.js
+msgid "Settings saved!"
+msgstr "Настройки сохранены!"
+
+#: assets/js/admin.js
+msgid "Error occurred"
+msgstr "Произошла ошибка"
+
+#: assets/js/admin.js
+msgid "Sync started"
+msgstr "Синхронизация запущена"
+
+#: assets/js/admin.js
+msgid "Testing..."
+msgstr "Тестирование..."
+
+#: assets/js/admin.js
+msgid "Connection OK"
+msgstr "Подключение в порядке"
+
+#: assets/js/admin.js
+msgid "This will sync all posts. Continue?"
+msgstr "Это синхронизирует все записи. Продолжить?"
+
+#: includes/class-multilingual-handler.php
+msgid "Polylang"
+msgstr "Polylang"
+
+#: includes/class-multilingual-handler.php
+msgid "WPML"
+msgstr "WPML"
+
+#: includes/class-multilingual-handler.php
+msgid "qTranslate-X"
+msgstr "qTranslate-X"
+
+#: includes/class-multilingual-handler.php
+msgid "MultilingualPress"
+msgstr "MultilingualPress"
+
+#: includes/class-sync-processor.php
+msgid "Sync completed successfully"
+msgstr "Синхронизация завершена успешно"
+
+#: includes/class-sync-processor.php
+msgid "Sync failed"
+msgstr "Синхронизация не удалась"
+
+#: includes/class-sync-processor.php
+msgid "Field synchronized"
+msgstr "Поле синхронизировано"
+
+#: includes/class-sync-processor.php
+msgid "No translations found"
+msgstr "Переводы не найдены"
+
+#: includes/class-sync-processor.php
+msgid "Processing batch"
+msgstr "Обработка пакета"
+
+#: includes/class-sync-processor.php
+msgid "Queue processed"
+msgstr "Очередь обработана"
+
+#: wp-meta-sync.php:692
+msgid "Settings"
+msgstr "Настройки"
+
+# Context: Button text
+msgctxt "button"
+msgid "Start Sync"
+msgstr "Запустить синхронизацию"
+
+# Context: Button text
+msgctxt "button"
+msgid "Stop Sync"
+msgstr "Остановить синхронизацию"
+
+# Context: Status message
+msgctxt "status"
+msgid "Running"
+msgstr "Выполняется"
+
+# Context: Status message
+msgctxt "status"
+msgid "Completed"
+msgstr "Завершено"
+
+# Context: Status message
+msgctxt "status"
+msgid "Failed"
+msgstr "Не удалось"
+
+# Context: Status message
+msgctxt "status"
+msgid "Pending"
+msgstr "В ожидании"
+
+# Context: Log level
+msgctxt "log"
+msgid "Info"
+msgstr "Информация"
+
+# Context: Log level
+msgctxt "log"
+msgid "Warning"
+msgstr "Предупреждение"
+
+# Context: Log level
+msgctxt "log"
+msgid "Error"
+msgstr "Ошибка"
+
+# Context: Log level
+msgctxt "log"
+msgid "Success"
+msgstr "Успех"
+
+# Translators: %d is the number of posts
+msgid "Processed %d posts"
+msgid_plural "Processed %d posts"
+msgstr[0] "Обработана %d запись"
+msgstr[1] "Обработано %d записи"
+msgstr[2] "Обработано %d записей"
+msgstr[3] "Обработано %d записей"
+
+# Translators: %d is the number of seconds
+msgid "Completed in %d second"
+msgid_plural "Completed in %d seconds"
+msgstr[0] "Завершено за %d секунду"
+msgstr[1] "Завершено за %d секунды"
+msgstr[2] "Завершено за %d секунд"
+msgstr[3] "Завершено за %d секунд"
+
+# Translators: %s is the plugin name
+msgid "Compatible with %s"
+msgstr "Совместимо с %s"
+
+# Translators: %s is the field name
+msgid "Syncing field: %s"
+msgstr "Синхронизация поля: %s"
+
+# Translators: %d is the queue size
+msgid "Queue size: %d items"
+msgstr "Размер очереди: %d элементов"
+
+# Help text
+msgid "Need help? Check our documentation"
+msgstr "Нужна помощь? Посмотрите нашу документацию"
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Support Forum"
+msgstr "Форум поддержки"
+
+msgid "Rate Plugin"
+msgstr "Оценить плагин"
+
+# Progress messages
+msgid "Initializing synchronization..."
+msgstr "Инициализация синхронизации..."
+
+msgid "Preparing data..."
+msgstr "Подготовка данных..."
+
+msgid "Synchronizing translations..."
+msgstr "Синхронизация переводов..."
+
+msgid "Cleaning up..."
+msgstr "Очистка..."
+
+msgid "Synchronization completed!"
+msgstr "Синхронизация завершена!"
+
+# Error messages
+msgid "Database connection failed"
+msgstr "Не удалось подключиться к базе данных"
+
+msgid "No multilingual plugin detected"
+msgstr "Плагин многоязычности не обнаружен"
+
+msgid "Invalid post type selected"
+msgstr "Выбран недопустимый тип записи"
+
+msgid "No meta fields configured"
+msgstr "Мета поля не настроены"
+
+msgid "Synchronization timeout"
+msgstr "Время синхронизации истекло"
+
+# Advanced settings
+msgid "Advanced Settings"
+msgstr "Расширенные настройки"
+
+msgid "Memory Limit"
+msgstr "Лимит памяти"
+
+msgid "Skip Empty Fields"
+msgstr "Пропустить пустые поля"
+
+msgid "Sync on Import"
+msgstr "Синхронизировать при импорте"
+
+msgid "Backup Before Sync"
+msgstr "Резервное копирование перед синхронизацией"
+
+msgid "Email Notifications"
+msgstr "Email уведомления"
+
+msgid "Send notification when sync completes"
+msgstr "Отправить уведомление при завершении синхронизации"
+
+msgid "Notification Email"
+msgstr "Email для уведомлений"
+
+# Export/Import settings
+msgid "Export Settings"
+msgstr "Экспорт настроек"
+
+msgid "Import Settings"
+msgstr "Импорт настроек"
+
+msgid "Download configuration file"
+msgstr "Скачать файл конфигурации"
+
+msgid "Upload configuration file"
+msgstr "Загрузить файл конфигурации"

@@ -1,0 +1,491 @@
+# English (United States) translation for WP Meta Sync.
+# Copyright (C) 2024 WP Meta Sync
+# This file is distributed under the same license as the WP Meta Sync plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Meta Sync 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-meta-sync\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English (United States)\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: wp-meta-sync\n"
+
+#. Plugin Name of the plugin
+msgid "WP Meta Sync"
+msgstr "WP Meta Sync"
+
+#. Plugin URI of the plugin
+msgid "https://github.com/your-repo/wp-meta-sync"
+msgstr "https://github.com/your-repo/wp-meta-sync"
+
+#. Description of the plugin
+msgid "High-performance synchronization of meta fields between post translations. Supports Polylang, WPML, qTranslate-X and other multilingual plugins. Optimized for large sites with 60,000+ posts and 2M+ meta records."
+msgstr "High-performance synchronization of meta fields between post translations. Supports Polylang, WPML, qTranslate-X and other multilingual plugins. Optimized for large sites with 60,000+ posts and 2M+ meta records."
+
+#. Author of the plugin
+msgid "Your Name"
+msgstr "Your Name"
+
+#: wp-meta-sync.php:205
+msgid "General Settings"
+msgstr "General Settings"
+
+#: wp-meta-sync.php:206
+msgid "Synchronization"
+msgstr "Synchronization"
+
+#: wp-meta-sync.php:207
+msgid "Performance"
+msgstr "Performance"
+
+#: wp-meta-sync.php:208
+msgid "Logs & Debug"
+msgstr "Logs & Debug"
+
+#: wp-meta-sync.php:219
+msgid "A multilingual plugin is required for this plugin to work. Supported plugins: Polylang, WPML, qTranslate-X, MultilingualPress."
+msgstr "A multilingual plugin is required for this plugin to work. Supported plugins: Polylang, WPML, qTranslate-X, MultilingualPress."
+
+#: wp-meta-sync.php:224
+msgid "Active multilingual plugin: %s"
+msgstr "Active multilingual plugin: %s"
+
+#: wp-meta-sync.php:235
+msgid "Meta Fields to Sync"
+msgstr "Meta Fields to Sync"
+
+#: wp-meta-sync.php:238
+msgid "Enter one meta field key per line. These fields will be synchronized between post translations."
+msgstr "Enter one meta field key per line. These fields will be synchronized between post translations."
+
+#: wp-meta-sync.php:241
+msgid "Common fields:"
+msgstr "Common fields:"
+
+#: wp-meta-sync.php:248
+msgid "Post Types to Sync"
+msgstr "Post Types to Sync"
+
+#: wp-meta-sync.php:258
+msgid "Select which post types should have their meta fields synchronized."
+msgstr "Select which post types should have their meta fields synchronized."
+
+#: wp-meta-sync.php:264
+msgid "Auto Sync"
+msgstr "Auto Sync"
+
+#: wp-meta-sync.php:267
+msgid "Automatically sync meta fields when posts are saved"
+msgstr "Automatically sync meta fields when posts are saved"
+
+#: wp-meta-sync.php:270
+msgid "When enabled, meta fields will be synchronized automatically when you save posts."
+msgstr "When enabled, meta fields will be synchronized automatically when you save posts."
+
+#: wp-meta-sync.php:278
+msgid "Manual Synchronization"
+msgstr "Manual Synchronization"
+
+#: wp-meta-sync.php:283
+msgid "Statistics"
+msgstr "Statistics"
+
+#: wp-meta-sync.php:290
+msgid "Current Status"
+msgstr "Current Status"
+
+#: wp-meta-sync.php:292
+msgid "Ready"
+msgstr "Ready"
+
+#: wp-meta-sync.php:298
+msgid "Start Full Synchronization"
+msgstr "Start Full Synchronization"
+
+#: wp-meta-sync.php:302
+msgid "Test Connection"
+msgstr "Test Connection"
+
+#: wp-meta-sync.php:318
+msgid "Batch Size"
+msgstr "Batch Size"
+
+#: wp-meta-sync.php:323
+msgid "Number of posts to process in each batch. Larger values = faster processing, but higher server load."
+msgstr "Number of posts to process in each batch. Larger values = faster processing, but higher server load."
+
+#: wp-meta-sync.php:325
+msgid "Recommended:"
+msgstr "Recommended:"
+
+#: wp-meta-sync.php:326
+msgid "50 for shared hosting, 100+ for VPS/dedicated servers"
+msgstr "50 for shared hosting, 100+ for VPS/dedicated servers"
+
+#: wp-meta-sync.php:333
+msgid "Max Execution Time"
+msgstr "Max Execution Time"
+
+#: wp-meta-sync.php:337
+msgid "seconds"
+msgstr "seconds"
+
+#: wp-meta-sync.php:339
+msgid "Maximum time for each sync operation. Script will automatically continue in background if needed."
+msgstr "Maximum time for each sync operation. Script will automatically continue in background if needed."
+
+#: wp-meta-sync.php:345
+msgid "Background Processing"
+msgstr "Background Processing"
+
+#: wp-meta-sync.php:348
+msgid "Enable background processing for large operations"
+msgstr "Enable background processing for large operations"
+
+#: wp-meta-sync.php:351
+msgid "Uses WordPress cron to process large sync operations in the background."
+msgstr "Uses WordPress cron to process large sync operations in the background."
+
+#: wp-meta-sync.php:357
+msgid "Cache Translations"
+msgstr "Cache Translations"
+
+#: wp-meta-sync.php:360
+msgid "Cache post translations to improve performance"
+msgstr "Cache post translations to improve performance"
+
+#: wp-meta-sync.php:363
+msgid "Recommended for sites with many posts. Cache is automatically cleared every hour."
+msgstr "Recommended for sites with many posts. Cache is automatically cleared every hour."
+
+#: wp-meta-sync.php:372
+msgid "Debug Mode"
+msgstr "Debug Mode"
+
+#: wp-meta-sync.php:375
+msgid "Enable debug logging"
+msgstr "Enable debug logging"
+
+#: wp-meta-sync.php:378
+msgid "Log detailed information about sync operations. Logs are stored in database and cleaned up daily."
+msgstr "Log detailed information about sync operations. Logs are stored in database and cleaned up daily."
+
+#: wp-meta-sync.php:383
+msgid "Recent Sync Log"
+msgstr "Recent Sync Log"
+
+#: wp-meta-sync.php:390
+msgid "Clear Log"
+msgstr "Clear Log"
+
+#: wp-meta-sync.php:394
+msgid "Refresh"
+msgstr "Refresh"
+
+#: wp-meta-sync.php:401
+msgid "Save Settings"
+msgstr "Save Settings"
+
+#: wp-meta-sync.php:427
+msgid "Total Posts"
+msgstr "Total Posts"
+
+#: wp-meta-sync.php:428
+msgid "Queue Size"
+msgstr "Queue Size"
+
+#: wp-meta-sync.php:429
+msgid "Last Full Sync"
+msgstr "Last Full Sync"
+
+#: wp-meta-sync.php:430
+msgid "Never"
+msgstr "Never"
+
+#: wp-meta-sync.php:444
+msgid "No log entries found."
+msgstr "No log entries found."
+
+#: wp-meta-sync.php:450
+msgid "Date"
+msgstr "Date"
+
+#: wp-meta-sync.php:451
+msgid "Post ID"
+msgstr "Post ID"
+
+#: wp-meta-sync.php:452
+msgid "Meta Key"
+msgstr "Meta Key"
+
+#: wp-meta-sync.php:453
+msgid "Action"
+msgstr "Action"
+
+#: wp-meta-sync.php:454
+msgid "Status"
+msgstr "Status"
+
+#: wp-meta-sync.php:455
+msgid "Message"
+msgstr "Message"
+
+#: wp-meta-sync.php:519
+msgid "Insufficient permissions"
+msgstr "Insufficient permissions"
+
+#: wp-meta-sync.php:528
+msgid "Settings saved successfully!"
+msgstr "Settings saved successfully!"
+
+#: wp-meta-sync.php:540
+msgid "Sync processor not available"
+msgstr "Sync processor not available"
+
+#: wp-meta-sync.php:547
+msgid "Synchronization started successfully!"
+msgstr "Synchronization started successfully!"
+
+#: wp-meta-sync.php:551
+msgid "Failed to start synchronization"
+msgstr "Failed to start synchronization"
+
+#: wp-meta-sync.php:608
+msgid "This plugin requires a multilingual plugin to be installed and activated. Supported: Polylang, WPML, qTranslate-X, MultilingualPress."
+msgstr "This plugin requires a multilingual plugin to be installed and activated. Supported: Polylang, WPML, qTranslate-X, MultilingualPress."
+
+#: assets/js/admin.js
+msgid "Saving..."
+msgstr "Saving..."
+
+#: assets/js/admin.js
+msgid "Settings saved!"
+msgstr "Settings saved!"
+
+#: assets/js/admin.js
+msgid "Error occurred"
+msgstr "Error occurred"
+
+#: assets/js/admin.js
+msgid "Sync started"
+msgstr "Sync started"
+
+#: assets/js/admin.js
+msgid "Testing..."
+msgstr "Testing..."
+
+#: assets/js/admin.js
+msgid "Connection OK"
+msgstr "Connection OK"
+
+#: assets/js/admin.js
+msgid "This will sync all posts. Continue?"
+msgstr "This will sync all posts. Continue?"
+
+#: includes/class-multilingual-handler.php
+msgid "Polylang"
+msgstr "Polylang"
+
+#: includes/class-multilingual-handler.php
+msgid "WPML"
+msgstr "WPML"
+
+#: includes/class-multilingual-handler.php
+msgid "qTranslate-X"
+msgstr "qTranslate-X"
+
+#: includes/class-multilingual-handler.php
+msgid "MultilingualPress"
+msgstr "MultilingualPress"
+
+#: includes/class-sync-processor.php
+msgid "Sync completed successfully"
+msgstr "Sync completed successfully"
+
+#: includes/class-sync-processor.php
+msgid "Sync failed"
+msgstr "Sync failed"
+
+#: includes/class-sync-processor.php
+msgid "Field synchronized"
+msgstr "Field synchronized"
+
+#: includes/class-sync-processor.php
+msgid "No translations found"
+msgstr "No translations found"
+
+#: includes/class-sync-processor.php
+msgid "Processing batch"
+msgstr "Processing batch"
+
+#: includes/class-sync-processor.php
+msgid "Queue processed"
+msgstr "Queue processed"
+
+#: wp-meta-sync.php:692
+msgid "Settings"
+msgstr "Settings"
+
+# Context: Button text
+msgctxt "button"
+msgid "Start Sync"
+msgstr "Start Sync"
+
+# Context: Button text
+msgctxt "button"
+msgid "Stop Sync"
+msgstr "Stop Sync"
+
+# Context: Status message
+msgctxt "status"
+msgid "Running"
+msgstr "Running"
+
+# Context: Status message
+msgctxt "status"
+msgid "Completed"
+msgstr "Completed"
+
+# Context: Status message
+msgctxt "status"
+msgid "Failed"
+msgstr "Failed"
+
+# Context: Status message
+msgctxt "status"
+msgid "Pending"
+msgstr "Pending"
+
+# Context: Log level
+msgctxt "log"
+msgid "Info"
+msgstr "Info"
+
+# Context: Log level
+msgctxt "log"
+msgid "Warning"
+msgstr "Warning"
+
+# Context: Log level
+msgctxt "log"
+msgid "Error"
+msgstr "Error"
+
+# Context: Log level
+msgctxt "log"
+msgid "Success"
+msgstr "Success"
+
+# Translators: %d is the number of posts
+msgid "Processed %d posts"
+msgid_plural "Processed %d posts"
+msgstr[0] "Processed %d post"
+msgstr[1] "Processed %d posts"
+
+# Translators: %d is the number of seconds
+msgid "Completed in %d second"
+msgid_plural "Completed in %d seconds"
+msgstr[0] "Completed in %d second"
+msgstr[1] "Completed in %d seconds"
+
+# Translators: %s is the plugin name
+msgid "Compatible with %s"
+msgstr "Compatible with %s"
+
+# Translators: %s is the field name
+msgid "Syncing field: %s"
+msgstr "Syncing field: %s"
+
+# Translators: %d is the queue size
+msgid "Queue size: %d items"
+msgstr "Queue size: %d items"
+
+# Help text
+msgid "Need help? Check our documentation"
+msgstr "Need help? Check our documentation"
+
+msgid "Documentation"
+msgstr "Documentation"
+
+msgid "Support Forum"
+msgstr "Support Forum"
+
+msgid "Rate Plugin"
+msgstr "Rate Plugin"
+
+# Progress messages
+msgid "Initializing synchronization..."
+msgstr "Initializing synchronization..."
+
+msgid "Preparing data..."
+msgstr "Preparing data..."
+
+msgid "Synchronizing translations..."
+msgstr "Synchronizing translations..."
+
+msgid "Cleaning up..."
+msgstr "Cleaning up..."
+
+msgid "Synchronization completed!"
+msgstr "Synchronization completed!"
+
+# Error messages
+msgid "Database connection failed"
+msgstr "Database connection failed"
+
+msgid "No multilingual plugin detected"
+msgstr "No multilingual plugin detected"
+
+msgid "Invalid post type selected"
+msgstr "Invalid post type selected"
+
+msgid "No meta fields configured"
+msgstr "No meta fields configured"
+
+msgid "Synchronization timeout"
+msgstr "Synchronization timeout"
+
+# Advanced settings
+msgid "Advanced Settings"
+msgstr "Advanced Settings"
+
+msgid "Memory Limit"
+msgstr "Memory Limit"
+
+msgid "Skip Empty Fields"
+msgstr "Skip Empty Fields"
+
+msgid "Sync on Import"
+msgstr "Sync on Import"
+
+msgid "Backup Before Sync"
+msgstr "Backup Before Sync"
+
+msgid "Email Notifications"
+msgstr "Email Notifications"
+
+msgid "Send notification when sync completes"
+msgstr "Send notification when sync completes"
+
+msgid "Notification Email"
+msgstr "Notification Email"
+
+# Export/Import settings
+msgid "Export Settings"
+msgstr "Export Settings"
+
+msgid "Import Settings"
+msgstr "Import Settings"
+
+msgid "Download configuration file"
+msgstr "Download configuration file"
+
+msgid "Upload configuration file"
+msgstr "Upload configuration file"
